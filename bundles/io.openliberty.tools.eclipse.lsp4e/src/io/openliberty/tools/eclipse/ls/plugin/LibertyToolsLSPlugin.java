@@ -100,7 +100,5 @@ public class LibertyToolsLSPlugin extends AbstractUIPlugin {
         getDefault().getLog().log(new Status(IStatus.ERROR, getPluginId(), errMsg, ex));
 
     }
-    
-    // Adding a comment for testing verifed commits 
 
 }
